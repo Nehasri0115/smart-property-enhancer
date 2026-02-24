@@ -1,0 +1,76 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+}
+
+.container {
+  width: 60%;
+  margin: auto;
+  text-align: center;
+  padding: 30px;
+}
+
+.title {
+  font-size: 32px;
+  color: #ffffff;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+input, select {
+  padding: 12px;
+  font-size: 18px;
+  border-radius: 8px;
+  border: none;
+}
+
+.main-btn {
+  padding: 12px;
+  font-size: 18px;
+  background-color: #ff9800;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.main-btn:hover {
+  background-color: #e68900;
+}
+
+.result {
+  margin-top: 25px;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  font-size: 20px;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+}
+
+.role-toggle button {
+  margin: 10px;
+  padding: 8px 15px;
+  font-size: 16px;
+  background: #673ab7;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.role-toggle button:hover {
+  background: #512da8;
+}
+
+.admin-panel {
+  margin-top: 30px;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  font-size: 20px;
+}
