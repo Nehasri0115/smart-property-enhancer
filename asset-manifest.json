@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/smart-property-enhancer/static/css/main.ef5031c3.css",
+    "main.js": "/smart-property-enhancer/static/js/main.2a0adf0d.js",
+    "static/js/453.92dc0435.chunk.js": "/smart-property-enhancer/static/js/453.92dc0435.chunk.js",
+    "index.html": "/smart-property-enhancer/index.html",
+    "main.ef5031c3.css.map": "/smart-property-enhancer/static/css/main.ef5031c3.css.map",
+    "main.2a0adf0d.js.map": "/smart-property-enhancer/static/js/main.2a0adf0d.js.map",
+    "453.92dc0435.chunk.js.map": "/smart-property-enhancer/static/js/453.92dc0435.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ef5031c3.css",
+    "static/js/main.2a0adf0d.js"
+  ]
+}
